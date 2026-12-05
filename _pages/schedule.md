@@ -21,12 +21,12 @@ Mass Atrocities](https://io-workshop.github.io/files/Fall_2026/Lansdale_DividedN
 
 ### Dec. 2 - [Enock Bulime](https://sites.google.com/view/enockbulime/home?pli=1&authuser=0) (Short Talk)
 
-- **Title:** [Price Shocks and Sovereign Debt Governance: Evidence from the IMF-World Bank Debt Sustainability Framework](https://io-workshop.github.io/files/Fall_2026/Enock_W.N._Bulime_paper.pdf)
+- **Title:** Price Shocks and Sovereign Debt Governance: Evidence from the IMF-World Bank Debt Sustainability Framework
 - **Discussant:** [Bernhard Reinsberg](https://www.gla.ac.uk/schools/socialpolitical/staff/bernhardreinsberg/)
   
 ### Dec. 16 - [Yaqi Ma](https://www.ie.edu/law-school/alumni-stories/yaqi-ma/) (Short Talk)
 
-- **Title:** [Climate Governance and WTO Law: The Palm Oil Precedent and the Evolving Framework for Environmental Regulation](https://io-workshop.github.io/files/Fall_2026/Draft_Paper_(1st_draft)_Yaqi_Ma.doc)
+- **Title:** [Climate Governance and WTO Law: The Palm Oil Precedent and the Evolving Framework for Environmental Regulation](https://io-workshop.github.io/files/Fall_2026/Draft_Paper_(2st_draft)_Yaqi_Ma.pdf)
 - **Discussant:** [Catherine Gascoigne](https://researchers.mq.edu.au/en/persons/catherine-gascoigne/)
 
 
